@@ -74,3 +74,4 @@ portfolio/
 │   └── index.css      ← Global reset
 └── package.json
 ```
+Thank you
